@@ -177,7 +177,7 @@
 <kbd><img alt="" height="17px" src="https://cdn.svglogos.dev/logos/nodejs-icon.svg" align="center" /></kbd>
 <kbd><img alt="" height="17px" src="https://cdn.svgporn.com/logos/javascript.svg" align="center" /></kbd>
 <kbd><img alt="" height="17px" src="https://cdn.svglogos.dev/logos/bootstrap.svg" align="center" /></kbd>
-<kbd><img alt="" height="17px" src="https://angularjs.org/img/ng-logo.png" align="center" /></kbd>
+<kbd><img alt="" height="17px" src="https://raw.githubusercontent.com/splincode/splincode/refs/heads/main/assets/angularjs.svg" align="center" /></kbd>
 <kbd><img alt="" height="17px" src="https://cdn.svgporn.com/logos/bash-icon.svg" align="center" /></kbd>
 
 <sup>☑ Занимался поддержкой legacy-кода в проектах на Angular.JS</sup><br>
