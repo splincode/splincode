@@ -24,7 +24,7 @@
 • 🎭 <a href="https://github.com/issues/search?q=is%3Apr%20author%3Asplincode%20repo%3Ajestjs%2Fjest">Jest</a>
 • 🏗️ <a href="https://github.com/issues/search?q=is%3Apr%20author%3Asplincode%20repo%3Ang-packagr%2Fng-packagr">ng-packagr</a><br>
 </sup>
-<br><br>
+<br>
 
 
 <a target="_blank" href="https://github.com/splincode/articles"><img src="https://img.shields.io/badge/%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8-48-yellowgreen" /></a>
